@@ -4,26 +4,8 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="e_profilo" parent="1" style="whiteSpace=wrap;html=1;align=center;fontStyle=1;" value="ProfiloRank" vertex="1">
+        <mxCell id="e_profilo" parent="1" style="whiteSpace=wrap;html=1;align=center;fontStyle=1;" value="Profilo" vertex="1">
           <mxGeometry height="40" width="120" x="600" y="40" as="geometry" />
-        </mxCell>
-        <mxCell id="a_mmr" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="18" width="18" x="765" y="25" as="geometry" />
-        </mxCell>
-        <mxCell id="t_mmr" parent="1" style="text;html=1;align=left;verticalAlign=middle;" value="mmr" vertex="1">
-          <mxGeometry height="24" width="50" x="788" y="21" as="geometry" />
-        </mxCell>
-        <mxCell id="a_lega" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="18" width="18" x="765" y="65" as="geometry" />
-        </mxCell>
-        <mxCell id="t_lega" parent="1" style="text;html=1;align=left;verticalAlign=middle;" value="lega" vertex="1">
-          <mxGeometry height="24" width="50" x="788" y="61" as="geometry" />
-        </mxCell>
-        <mxCell id="l_mmr" edge="1" parent="1" source="e_profilo" style="endArrow=none;html=1;rounded=0;" target="a_mmr">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l_lega" edge="1" parent="1" source="e_profilo" style="endArrow=none;html=1;rounded=0;" target="a_lega">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="r_profilo" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="ha_profilo" vertex="1">
           <mxGeometry height="60" width="120" x="600" y="125" as="geometry" />
@@ -62,16 +44,16 @@
           <mxGeometry height="24" width="60" x="455" y="264" as="geometry" />
         </mxCell>
         <mxCell id="a_g_oro" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="18" width="18" x="765" y="182" as="geometry" />
+          <mxGeometry height="18" width="18" x="800" y="30" as="geometry" />
         </mxCell>
         <mxCell id="t_g_oro" parent="1" style="text;html=1;align=left;verticalAlign=middle;" value="oro" vertex="1">
-          <mxGeometry height="24" width="50" x="788" y="178" as="geometry" />
+          <mxGeometry height="24" width="50" x="830" y="30" as="geometry" />
         </mxCell>
         <mxCell id="a_g_dust" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="18" width="18" x="765" y="220" as="geometry" />
+          <mxGeometry height="18" width="18" x="774" y="72" as="geometry" />
         </mxCell>
         <mxCell id="t_g_dust" parent="1" style="text;html=1;align=left;verticalAlign=middle;" value="dust" vertex="1">
-          <mxGeometry height="24" width="50" x="788" y="216" as="geometry" />
+          <mxGeometry height="24" width="50" x="810" y="69" as="geometry" />
         </mxCell>
         <mxCell id="l_g_id" edge="1" parent="1" source="e_giocatore" style="endArrow=none;html=1;rounded=0;" target="a_g_id">
           <mxGeometry relative="1" as="geometry" />
@@ -82,10 +64,12 @@
         <mxCell id="l_g_mail" edge="1" parent="1" source="e_giocatore" style="endArrow=none;html=1;rounded=0;" target="a_g_mail">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="l_g_oro" edge="1" parent="1" source="e_giocatore" style="endArrow=none;html=1;rounded=0;" target="a_g_oro">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="l_g_oro" edge="1" parent="1" source="e_profilo" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="a_g_oro">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="220" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="l_g_dust" edge="1" parent="1" source="e_giocatore" style="endArrow=none;html=1;rounded=0;" target="a_g_dust">
+        <mxCell id="l_g_dust" edge="1" parent="1" source="e_profilo" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="a_g_dust">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="r_crea" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="crea" vertex="1">
